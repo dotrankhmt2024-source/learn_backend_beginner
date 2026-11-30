@@ -1,0 +1,28 @@
+{
+  "name": "full-backend-zero",
+  "version": "1.0.0",
+  "description": "Hoi Dan IT fullstack backend zero",
+  "keywords": [
+    "nodejs",
+    "react"
+  ],
+  "homepage": "https://github.com/dotrankhmt2024-source/learn_backend_beginner#readme",
+  "bugs": {
+    "url": "https://github.com/dotrankhmt2024-source/learn_backend_beginner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotrankhmt2024-source/learn_backend_beginner.git"
+  },
+  "license": "ISC",
+  "author": "Hoi dan IT",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2"
+  }
+}
